@@ -1,0 +1,21 @@
+pipeline {
+ agent any
+
+ stages {
+
+  stage('Pull Code') {
+   steps {
+    git branch: 'main',
+    url: 'https://github.com/palaksaraf21/jenkins-pipeline-demo.git'
+   }
+  }
+
+  stage('Build') {
+   steps {
+    echo 'Code pulled successfully'
+   }
+  }
+
+ }
+
+}
